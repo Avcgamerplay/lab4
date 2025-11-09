@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Algashev4Lab/1.0.0": {
+        "runtime": {
+          "Algashev4Lab.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Algashev4Lab/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

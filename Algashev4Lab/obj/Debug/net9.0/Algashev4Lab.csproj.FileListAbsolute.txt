@@ -1,0 +1,14 @@
+C:\Users\Admin\source\repos\Algashev4Lab\Algashev4Lab\bin\Debug\net9.0\Algashev4Lab.exe
+C:\Users\Admin\source\repos\Algashev4Lab\Algashev4Lab\bin\Debug\net9.0\Algashev4Lab.deps.json
+C:\Users\Admin\source\repos\Algashev4Lab\Algashev4Lab\bin\Debug\net9.0\Algashev4Lab.runtimeconfig.json
+C:\Users\Admin\source\repos\Algashev4Lab\Algashev4Lab\bin\Debug\net9.0\Algashev4Lab.dll
+C:\Users\Admin\source\repos\Algashev4Lab\Algashev4Lab\bin\Debug\net9.0\Algashev4Lab.pdb
+C:\Users\Admin\source\repos\Algashev4Lab\Algashev4Lab\obj\Debug\net9.0\Algashev4Lab.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\source\repos\Algashev4Lab\Algashev4Lab\obj\Debug\net9.0\Algashev4Lab.AssemblyInfoInputs.cache
+C:\Users\Admin\source\repos\Algashev4Lab\Algashev4Lab\obj\Debug\net9.0\Algashev4Lab.AssemblyInfo.cs
+C:\Users\Admin\source\repos\Algashev4Lab\Algashev4Lab\obj\Debug\net9.0\Algashev4Lab.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\Algashev4Lab\Algashev4Lab\obj\Debug\net9.0\Algashev4Lab.dll
+C:\Users\Admin\source\repos\Algashev4Lab\Algashev4Lab\obj\Debug\net9.0\refint\Algashev4Lab.dll
+C:\Users\Admin\source\repos\Algashev4Lab\Algashev4Lab\obj\Debug\net9.0\Algashev4Lab.pdb
+C:\Users\Admin\source\repos\Algashev4Lab\Algashev4Lab\obj\Debug\net9.0\Algashev4Lab.genruntimeconfig.cache
+C:\Users\Admin\source\repos\Algashev4Lab\Algashev4Lab\obj\Debug\net9.0\ref\Algashev4Lab.dll
